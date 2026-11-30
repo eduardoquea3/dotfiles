@@ -61,7 +61,7 @@ bind(
   mainMod .. " + mouse:273",
   group "Window Management|Move/Resize" .. " resize window",
   hl.dsp.window.resize(),
-  { drag = true }
+  { mouse = true }
 )
 
 -- =============================================================================
@@ -146,7 +146,7 @@ bind(
 -- =============================================================================
 -- Utilities
 -- =============================================================================
-bind("CTRL + SPACE", group "Hex" .. " toggle dictation", hl.dsp.global "anomaly.hex:dictation")
+bind("CTRL + SPACE", group "Hex" .. " toggle dictation", hl.dsp.global "anomaly.hex:dictation-CTRL-space")
 bind(mainMod .. " + P", group "Utilities" .. " screenshot", hl.dsp.exec_cmd(scripts .. "/screenshot.sh s"))
 bind(mainMod .. " + SHIFT + R", group "Utilities" .. " reload config", hl.dsp.exec_cmd "hyprctl reload")
 bind(mainMod .. " + B", group "Utilities" .. " toggle quickshell", hl.dsp.exec_cmd "qs ipc call bar toggle")
