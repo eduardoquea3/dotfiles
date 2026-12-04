@@ -83,3 +83,5 @@ temp_interactive_push.bat
 /opencode/
 /orca/
 /pi/
+config.bat
+node_modules
