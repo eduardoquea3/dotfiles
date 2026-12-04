@@ -5,6 +5,9 @@ onboarding = false
 prefix = "ctrl+o"
 toggle_sidebar = "ctrl+b"
 new_worktree = "prefix+shift+g"
+split_vertical = ["alt+shift+d", "ctrl+shift+o"]
+split_horizontal = "ctrl+shift+d"
+zoom = "ctrl+shift+z"
 
 # Switch tabs with prefix+1..9 and workspaces with direct Ctrl+1..9.
 switch_tab = "alt+shift+1..9"
