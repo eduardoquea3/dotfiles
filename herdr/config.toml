@@ -4,6 +4,7 @@ onboarding = false
 # Use Ctrl+O as Herdr's prefix key.
 prefix = "ctrl+o"
 toggle_sidebar = "ctrl+b"
+new_workspace = "ctrl+shift+n"
 new_worktree = "prefix+shift+g"
 split_vertical = ["alt+shift+d", "ctrl+shift+o"]
 split_horizontal = "ctrl+shift+d"
@@ -12,8 +13,10 @@ focus_pane_right = "ctrl+shift+l"
 focus_pane_left = "ctrl+shift+h"
 focus_pane_down = "ctrl+shift+j"
 focus_pane_up = "ctrl+shift+k"
+close_pane = "ctrl+shift+x"
 
 # Switch tabs with prefix+1..9 and workspaces with direct Ctrl+1..9.
+new_tab = "ctrl+shift+t"
 switch_tab = "alt+shift+1..9"
 next_tab = "ctrl+tab"
 previous_tab = "ctrl+shift+tab"
